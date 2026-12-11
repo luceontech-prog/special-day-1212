@@ -1,0 +1,5 @@
+Versão 1.2 — Through My Eyes
+Teste local: abra docs/index.html.
+Copie docs para seu projeto, preservando declaracao.mp3.
+A galeria contém 6 fotos. A imagem de Amigos Próximos não foi incluída.
+Não publique fotos sem autorização. GitHub Pages público expõe também os arquivos de imagem.
